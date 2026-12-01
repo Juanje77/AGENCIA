@@ -211,6 +211,16 @@ web cuando se agotan los cupos), eso requiere pasar a una integración con la
 API de Mercado Pago y guardar un Access Token como variable de entorno —
 hoy no está implementado.
 
+### Landing cinematográfica de Punta Cana (`experiencia-punta-cana/`)
+
+Una pieza aparte, pensada para campaña o para compartir por WhatsApp/redes:
+un solo `index.html` autocontenido (sin depender del resto del sitio) con
+scroll cinematográfico, adaptado de una plantilla gratuita de
+[capazero.app](https://capazero.app) a la marca de Esplora y a la salida
+real de Punta Cana. Tiene sus propias imágenes placeholder (a reemplazar
+por fotos reales o generadas con IA — los prompts están en su propio
+`PROMPT.md`) y su propio `LEEME.md` con el detalle de qué falta.
+
 ---
 
 ## Puesta en marcha
