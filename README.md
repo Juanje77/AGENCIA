@@ -214,12 +214,18 @@ hoy no está implementado.
 ### Landing cinematográfica de Punta Cana (`experiencia-punta-cana/`)
 
 Una pieza aparte, pensada para campaña o para compartir por WhatsApp/redes:
-un solo `index.html` autocontenido (sin depender del resto del sitio) con
-scroll cinematográfico, adaptado de una plantilla gratuita de
-[capazero.app](https://capazero.app) a la marca de Esplora y a la salida
-real de Punta Cana. Tiene sus propias imágenes placeholder (a reemplazar
-por fotos reales o generadas con IA — los prompts están en su propio
-`PROMPT.md`) y su propio `LEEME.md` con el detalle de qué falta.
+un solo `index.html` con scroll cinematográfico, adaptado de una plantilla
+gratuita de [capazero.app](https://capazero.app) a la marca de Esplora y a
+la salida real de Punta Cana. Tiene sus propias imágenes placeholder (a
+reemplazar por fotos reales o generadas con IA — los prompts están en su
+propio `PROMPT.md`) y su propio `LEEME.md` con el detalle de qué falta.
+
+Está en vivo en el sitio real, en `/salidas-grupales/punta-cana/experiencia`
+(registrada en `PAGINAS_PUBLICAS`, `src/agencia/web/rutas.py`). La carpeta
+`experiencia-punta-cana/` es la fuente de trabajo; la copia que de verdad
+sirve el sitio vive en `src/agencia/web/estatico/punta-cana-experiencia.html`
+y `src/agencia/web/estatico/punta-cana/img/` — el `LEEME.md` de la carpeta
+explica cómo sincronizar una con la otra después de cada cambio.
 
 ---
 

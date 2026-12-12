@@ -131,6 +131,7 @@ PAGINAS_PUBLICAS = {
     "/salidas-grupales/mendoza": "itinerario-mendoza.html",
     "/salidas-grupales/calafate": "itinerario-calafate.html",
     "/salidas-grupales/punta-cana": "itinerario-punta-cana.html",
+    "/salidas-grupales/punta-cana/experiencia": "punta-cana-experiencia.html",
     "/salidas-grupales/vina-del-mar": "itinerario-vina-del-mar.html",
     "/a-medida": "a-medida.html",
     "/nosotros": "nosotros.html",

@@ -46,10 +46,34 @@ del sistema.
   que ya tiene el resto del sitio — completar cuando estén las cuentas
   reales.
 
-## Publicarla
-Igual que la plantilla original: subí esta carpeta entera (con `img/` y
-`video/` si los agregás) a Cloudflare Pages, Vercel o donde prefieras. No
-depende del resto del sitio de Esplora — es autocontenida.
+## Dónde está publicada
+Ya está en vivo en el sitio real, en
+`/salidas-grupales/punta-cana/experiencia` (la registra
+`PAGINAS_PUBLICAS` en `src/agencia/web/rutas.py`). Esta carpeta
+(`experiencia-punta-cana/`) es la **fuente de trabajo**: se edita acá, y la
+copia que de verdad se sirve es otra, dentro de `src/agencia/web/estatico/`:
+
+- `src/agencia/web/estatico/punta-cana-experiencia.html` — copia de
+  `index.html` con las rutas de imagen reescritas de `img/...` a
+  `/estatico/punta-cana/img/...` (así las resuelve el despachador de rutas,
+  igual que cualquier otra imagen del sitio).
+- `src/agencia/web/estatico/punta-cana/img/` — copia de la carpeta `img/`
+  de aquí.
+
+Después de cualquier cambio en `index.html` o en `img/` (por ejemplo, al
+reemplazar los placeholders por las imágenes reales), hay que repetir ese
+mismo paso para que se vea en el sitio real:
+
+```bash
+cp experiencia-punta-cana/index.html src/agencia/web/estatico/punta-cana-experiencia.html
+sed -i 's#img/#/estatico/punta-cana/img/#g' src/agencia/web/estatico/punta-cana-experiencia.html
+cp -r experiencia-punta-cana/img/* src/agencia/web/estatico/punta-cana/img/
+```
+
+Esta carpeta (`experiencia-punta-cana/`) también sigue funcionando sola
+-con doble clic, sin depender del sitio- si alguna vez hace falta
+compartirla como archivo suelto o subirla a otro lado (Cloudflare Pages,
+etc.).
 
 ## Créditos
 Plantilla base "Ambrosía" de [capazero.app](https://capazero.app), gratuita
